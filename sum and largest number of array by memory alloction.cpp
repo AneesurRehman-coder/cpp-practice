@@ -1,13 +1,4 @@
-//Array Sum and Largest Number
-//Create a structure number containing:
-//- Pointer *arr
-//- Integer n
-//- sum
-//- largest
-//Functions:
-//1. input() – Input array size and elements.
-//2. calculate() – Find sum and largest number.
-//3. display() – Display the results.
+
 #include<iostream>
 #include<cstdlib>
 using namespace std;
