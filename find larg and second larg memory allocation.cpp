@@ -1,10 +1,4 @@
-//In calculate():
-//1. Find the largest number.
-//2. Find the second-largest distinct number.
-//3. Display both.
-//For example, input:
-//12 45 7 89 23
-//Expected second largest: 45.
+//find large and second large in array size of unknown size using allocating memory
 #include<iostream>
 #include<cstdlib>
 using namespace std;
