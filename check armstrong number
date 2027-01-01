@@ -1,0 +1,30 @@
+//Write a C++ program that checks whether a number is an Armstrong number.
+#include<iostream>
+#include<cmath>
+using namespace std;
+int main(){
+    int n;
+    //1³ + 5³ + 3³ = 153
+    cout<<"enter any number to check its Armstrong or not";
+    cin>>n;
+    int k=n,last=0,sum=0,count=0;
+    while(k>0){
+        last=k%10;
+        count=count+1;
+        k=k/10;
+    }
+    k=n;
+    while(k>0){
+        last=k%10;
+        sum=sum+pow(last,count);
+        k=k/10;
+    }
+    k=n;
+    if(k==sum){
+        cout<<"its Armstrong";
+    }
+    else{
+        cout<<"its not Armstrong";
+    }
+
+}
